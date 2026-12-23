@@ -17,7 +17,7 @@ target_link_libraries(pans PUBLIC pans_options)
 
 target_compile_options(pans PRIVATE
     # 主库需要更严格的警告
-    $<$<OR:$<CXX_COMPILER_ID:GNU>, $<CXX_COMPILER_ID:Clang>>:
+    $<$<OR:$<CXX_COMPILER_ID:GNU>,$<CXX_COMPILER_ID:Clang>>:
         -Werror # 将警告视为错误
         # -Wno-unused-parameter # 忽略未使用的参数警告
     >
